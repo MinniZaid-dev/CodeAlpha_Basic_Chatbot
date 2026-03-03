@@ -44,7 +44,8 @@ This project helps beginners understand string manipulation, dictionary mapping,
 
 ## 🛠️ How to Run
 
-1. *Install Python (if not installed):*
+1. Install Python (if not installed)
+https://www.python.org/downloads/
   
 
 2. *Clone the repository:*
